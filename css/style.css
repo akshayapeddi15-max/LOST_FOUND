@@ -1,0 +1,392 @@
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: bg 10s infinite;
+    color: white;
+}
+
+@keyframes bg {
+    0% { background-position: 0% }
+    50% { background-position: 100% }
+    100% { background-position: 0% }
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+/* ===== INPUTS ===== */
+input, textarea, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+/* ===== BUTTON ===== */
+button {
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0072ff;
+}
+
+/* ===== LINKS ===== */
+a {
+    display: block;
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.1);
+}
+
+a:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+/* ===== CARD ===== */
+.card {
+    background: rgba(255,255,255,0.15);
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+/* ===== IMAGE ===== */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* ===== MATCH DISPLAY ===== */
+.match-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.match-card .item {
+    width: 45%;
+}
+
+.match-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ===== SCORE ===== */
+.score {
+    font-size: 20px;
+    font-weight: bold;
+    color: yellow;
+}
+
+/* ===== PROGRESS BAR ===== */
+.bar {
+    width: 100%;
+    height: 8px;
+    background: #ccc;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.fill {
+    height: 100%;
+    background: limegreen;
+    border-radius: 5px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(0,0,0,0.3);
+    padding: 10px;
+}
+
+.navbar a {
+    background: none;
+    margin: 0;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    .match-card {
+        flex-direction: column;
+    }
+
+    .match-card .item {
+        width: 100%;
+    }
+}
+
+/* ===== LOGO ===== */
+.logo {
+    width: 92px !important;
+    height: 92px !important;
+    object-fit: contain;
+}
+/* ===== COLLEGE NAME ===== */
+.college-name {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #eee;
+}
+
+h1 {
+    margin-top: 10px;
+}
+
+
+/* ===== CENTER LOGIN PAGE ===== */
+.center-box {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form styling */
+.center-box form {
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+/* MATCH PAGE */
+.match-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1c2b36;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.match-item {
+    width: 40%;
+    text-align: center;
+}
+
+.match-item img {
+    width: 100%;
+    height: 140px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.score-box {
+    text-align: center;
+}
+
+.score {
+    font-size: 22px;
+    font-weight: bold;
+    color: yellow;
+}
+
+/* CLAIM PAGE */
+.claim-card {
+    background: #1c2b36;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* MATCH CARD */
+.match-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1c2b36;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.match-item {
+    width: 40%;
+    text-align: center;
+}
+
+.match-item img {
+    width: 100%;
+    height: 160px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.match-item h3 {
+    margin: 5px 0;
+}
+
+.match-item p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* SCORE */
+.score-box {
+    text-align: center;
+    width: 20%;
+}
+
+.score {
+    font-size: 26px;
+    font-weight: bold;
+    color: yellow;
+}
+
+/* PROGRESS BAR */
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #444;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+.fill {
+    height: 100%;
+    background: limegreen;
+    border-radius: 5px;
+}
+
+/* SIDE BY SIDE LAYOUT */
+.two-columns {
+    display: flex;
+    gap: 20px;
+}
+
+.column {
+    width: 50%;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+    .two-columns {
+        flex-direction: column;
+    }
+
+    .column {
+        width: 100%;
+    }
+}
+
+/* SPLIT SCREEN */
+/* SPLIT CONTAINER FIX */
+.split-container {
+    width: 90%;          /* reduce width */
+    max-width: 1100px;   /* limit maximum width */
+    margin: 20px auto;   /* center horizontally */
+    display: flex;
+    gap: 20px;
+}
+/* LEFT & RIGHT */
+.split {
+    width: 50%;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+/* LEFT SIDE */
+.left {
+    border-right: 2px solid #444;
+}
+
+/* RIGHT SIDE */
+.right {
+    border-left: 2px solid #444;
+}
+
+/* CARDS */
+.card {
+    background: #1c2b36;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* LOST STYLE */
+.lost-card {
+    border-left: 5px solid red;
+}
+
+/* FOUND STYLE */
+.found-card {
+    border-left: 5px solid limegreen;
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;   /* IMPORTANT CHANGE */
+    background: #000;      /* black background for empty space */
+    border-radius: 10px;
+}
+/* MOBILE */
+@media(max-width:768px){
+    .split-container {
+        flex-direction: column;
+    }
+    .split {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.status {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* COLORS */
+.status:contains("claimed") {
+    color: red;
+}
